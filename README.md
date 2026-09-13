@@ -1,19 +1,19 @@
 # ProTrainer-IV
 
 ProTrainer-IV est un modmenu Lua pour GTA IV, exécuté via
-[TrainerInjector](https://github.com/Zalgo-Dev/Trainer_Injector).
+[LuaModLoader](https://github.com/Zalgo-Dev/LuaModLoader).
 
 ## Installation
 
 1. Crée un dossier n'importe où (recommandé : bureau ou documents).
 2. Télécharge la dernière release de
-   [TrainerInjector](https://github.com/Zalgo-Dev/Trainer_Injector/releases)
-   (`TrainerInjector.exe`, `TrainerInjector.dll`, `Scintilla.dll`,
+   [LuaModLoader](https://github.com/Zalgo-Dev/LuaModLoader/releases)
+   (`LuaModLoader.exe`, `LuaModLoader.dll`, `Scintilla.dll`,
    `Lexilla.dll`) et place les 4 fichiers dans ce dossier.
 3. Glisse le dossier [`mods`](mods) de ce dépôt dans le même dossier.
-4. Lance `TrainerInjector.exe`.
+4. Lance `LuaModLoader.exe`.
 5. Lance GTA IV et attends d'être en jeu (personnage visible).
-6. Retourne dans `TrainerInjector.exe` et clique sur "Injecter".
+6. Retourne dans `LuaModLoader.exe` et clique sur "Injecter".
 7. Double-clique sur `main.lua` dans la liste à droite - il se charge dans
    l'éditeur de code.
 8. Clique sur "Executer" - le mod menu est prêt.
@@ -23,7 +23,7 @@ ProTrainer-IV est un modmenu Lua pour GTA IV, exécuté via
 
 - Navigation dans le menu en jeu : flèches + Entrée/Retour, touche **F4**
   pour ouvrir/fermer.
-- Dans `TrainerInjector.exe` : double-clique un script pour le charger dans
+- Dans `LuaModLoader.exe` : double-clique un script pour le charger dans
   l'éditeur, "Executer" pour le lancer, "Sauver" pour enregistrer tes
   modifications.
 
