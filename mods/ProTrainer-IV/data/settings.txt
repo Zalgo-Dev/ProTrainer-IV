@@ -1,0 +1,5 @@
+menuX=77
+menuY=41
+menuW=266
+bgAlpha=215
+mouse=0
