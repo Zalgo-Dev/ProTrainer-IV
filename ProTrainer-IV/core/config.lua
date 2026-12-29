@@ -23,10 +23,10 @@ MENU_FOOTER_H   = 14
 MENU_PAD_X      = 8
 MAX_VISIBLE     = 14
 
-TITLE_FONT_SIZE     = 36
-TITLE_FONT_FILE     = "assets/pricedown.otf"
-TITLE_FONT          = "Pricedown"
-TITLE_FONT_FALLBACK = "Impact"
+TITLE_FONT_SIZE     = 30
+TITLE_FONT_FILE     = "assets/chalet.ttf"
+TITLE_FONT          = "Chalet-LondonNineteenSixty"
+TITLE_FONT_FALLBACK = "Segoe UI"
 SUBTITLE_FONT_SIZE  = 13
 ITEM_FONT_SIZE      = 14
 COUNTER_FONT_SIZE   = 12

@@ -56,9 +56,8 @@ ProTrainer-IV/
 ├── core/               -- config, état, moteur de menu, utilitaires
 ├── features/           -- une fonctionnalité par fichier
 ├── data/               -- catalogues, paramètres et sauvegardes
-└── assets/             -- police Pricedown (header du menu)
+└── assets/             -- police Chalet LondonNineteenSixty (header du menu)
 ```
 
-La police du header est
-[Pricedown](https://typodermicfonts.com/pricedown/) de Typodermic Fonts,
-freeware, incluse non modifiée.
+La police du header est Chalet LondonNineteenSixty, la police des menus de
+GTA IV / GTA V, extraite des fichiers du jeu.

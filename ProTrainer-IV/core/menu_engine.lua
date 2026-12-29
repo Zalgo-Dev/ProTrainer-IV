@@ -271,14 +271,9 @@ end
 local function drawTitle(L)
     Draw.Rect(L.x, L.y, L.w, L.titleH, rgba(COLOR_TITLE, 255))
     local font = ensureTitleFont()
-    local tw, th = textSize(ROOT_TITLE, TITLE_FONT_SIZE, font)
-    local tx = L.x + math.floor((L.w - tw) / 2)
-    local ty = L.y + math.floor((L.titleH - th) / 2)
-    local color = rgba(COLOR_TEXT, 255)
-    local bold = math.max(1, px(1))
-    for dx = 0, bold do
-        drawText(tx + dx, ty, ROOT_TITLE, color, TITLE_FONT_SIZE, font)
-    end
+    local tw = textSize(ROOT_TITLE, TITLE_FONT_SIZE, font)
+    drawTextV(L.x + math.floor((L.w - tw) / 2), L.y, L.titleH, ROOT_TITLE,
+              rgba(COLOR_TEXT, 255), TITLE_FONT_SIZE, font)
 end
 
 local function drawSubtitle(L)
