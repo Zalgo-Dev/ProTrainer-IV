@@ -30,7 +30,7 @@ TITLE_FONT_FALLBACK = "Segoe UI"
 SUBTITLE_FONT_SIZE  = 13
 ITEM_FONT_SIZE      = 14
 COUNTER_FONT_SIZE   = 12
-ITEM_FONT           = "Segoe UI"
+ITEM_FONT           = "Chalet-LondonNineteenSixty"
 
 CHAR_W = 7
 CHAR_H = 16

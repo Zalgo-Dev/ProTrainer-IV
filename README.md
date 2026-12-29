@@ -56,8 +56,8 @@ ProTrainer-IV/
 ├── core/               -- config, état, moteur de menu, utilitaires
 ├── features/           -- une fonctionnalité par fichier
 ├── data/               -- catalogues, paramètres et sauvegardes
-└── assets/             -- police Chalet LondonNineteenSixty (header du menu)
+└── assets/             -- police Chalet LondonNineteenSixty (textes du menu)
 ```
 
-La police du header est Chalet LondonNineteenSixty, la police des menus de
+La police du menu est Chalet LondonNineteenSixty, la police des menus de
 GTA IV / GTA V, extraite des fichiers du jeu.
