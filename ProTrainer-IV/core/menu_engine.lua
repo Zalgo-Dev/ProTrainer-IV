@@ -268,45 +268,12 @@ local function drawCursor()
     end
 end
 
-local HEADER_STEPS = 8
-local ACCENT_LINE_H = 2
-
-local function lerpColor(a, b, t)
-    return {
-        math.floor(a[1] + (b[1] - a[1]) * t + 0.5),
-        math.floor(a[2] + (b[2] - a[2]) * t + 0.5),
-        math.floor(a[3] + (b[3] - a[3]) * t + 0.5),
-    }
-end
-
 local function drawTitle(L)
-    local lineH = px(ACCENT_LINE_H)
-    local bandH = L.titleH - lineH
-
-    for i = 0, HEADER_STEPS - 1 do
-        local t = i / (HEADER_STEPS - 1)
-        local y0 = L.y + math.floor(bandH * i / HEADER_STEPS)
-        local y1 = L.y + math.floor(bandH * (i + 1) / HEADER_STEPS)
-        Draw.Rect(L.x, y0, L.w, y1 - y0,
-                  rgba(lerpColor(COLOR_TITLE_TOP, COLOR_TITLE_BOT, t), 255))
-    end
-
-    Draw.Rect(L.x, L.y + bandH, L.w, lineH, rgba(COLOR_ACCENT, 255))
-
+    Draw.Rect(L.x, L.y, L.w, L.titleH, rgba(COLOR_TITLE, 255))
     local font = ensureTitleFont()
-    local accent = TITLE_ACCENT or ""
-    local tw, th = textSize(ROOT_TITLE, TITLE_FONT_SIZE, font)
-    local aw, gap = 0, 0
-    if accent ~= "" then
-        aw = textSize(accent, TITLE_FONT_SIZE, font)
-        gap = px(6)
-    end
-    local tx = L.x + math.floor((L.w - tw - gap - aw) / 2)
-    local ty = L.y + math.floor((bandH - th) / 2)
-    drawText(tx, ty, ROOT_TITLE, rgba(COLOR_TEXT, 255), TITLE_FONT_SIZE, font)
-    if aw > 0 then
-        drawText(tx + tw + gap, ty, accent, rgba(COLOR_ACCENT, 255), TITLE_FONT_SIZE, font)
-    end
+    local tw = textSize(ROOT_TITLE, TITLE_FONT_SIZE, font)
+    drawTextV(L.x + math.floor((L.w - tw) / 2), L.y, L.titleH, ROOT_TITLE,
+              rgba(COLOR_TEXT, 255), TITLE_FONT_SIZE, font)
 end
 
 local function drawSubtitle(L)
