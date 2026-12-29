@@ -13,8 +13,10 @@ du loader.
 
 ## Installation
 
-1. Copie le dossier [`mods/ProTrainer-IV`](mods/ProTrainer-IV) de ce dépôt
-   dans le dossier `mods/` de LuaModLoader (à côté de `GTAIV.exe`).
+1. Télécharge ce dépôt (**Code → Download ZIP**, ou `git clone`) et place le
+   contenu dans un dossier `ProTrainer-IV` à l'intérieur du dossier `mods/`
+   de LuaModLoader (à côté de `GTAIV.exe`), pour obtenir
+   `mods/ProTrainer-IV/manifest.lua`.
 2. Lance le jeu. Le mod démarre tout seul une fois en jeu
    (`autostart = true` dans le manifest).
 3. Appuie sur **F4** pour ouvrir le menu.
@@ -48,7 +50,7 @@ du loader.
 ## Structure du mod
 
 ```
-mods/ProTrainer-IV/
+ProTrainer-IV/
 ├── manifest.lua        -- déclaration du mod (autostart)
 ├── main.lua            -- boucle principale
 ├── menus.lua           -- arbre des menus
